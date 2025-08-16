@@ -1,0 +1,426 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: Hellix-bold;
+    src: url(../font/Hellix-Bold.ttf);
+}
+
+@font-face {
+    font-family: Hellix-semibold;
+    src: url(../font/Hellix-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: Hellix-regular;
+    src: url(../font/Hellix-Regular.ttf);
+}
+
+@font-face {
+    font-family: Hellix-medium;
+    src: url(../font/Hellix-Medium.ttf);
+}
+
+header {
+    nav {
+        background-color: #fff;
+
+        a {
+            font-family: Hellix-semibold !important;
+            font-weight: 600 !important;
+            font-size: 18px !important;
+            leading-trim: NONE;
+            line-height: 120%;
+            letter-spacing: 0%;
+            color: rgba(77, 82, 95, 1) !important;
+        }
+
+        button {
+            background-color: rgba(42, 51, 46, 1);
+            padding: 12px 17px;
+            border-radius: 100px;
+
+            a {
+                font-family: Hellix-semibold;
+                font-weight: 600;
+                font-size: 16px !important;
+                leading-trim: NONE;
+                line-height: 150%;
+                text-decoration: none;
+                letter-spacing: 0%;
+                text-align: center;
+                vertical-align: middle;
+                color: #fff !important;
+            }
+        }
+    }
+}
+
+
+.impact {
+    .container {
+        border-radius: 8px;
+        padding: 80px 40px;
+        background: rgba(223, 224, 219, 1) url('../Images/Impact_bg.png') no-repeat center center;
+        background-size: cover;
+    }
+
+    h6 {
+        font-family: Hellix-semibold;
+        font-weight: 600;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 150%;
+        letter-spacing: 0%;
+        text-align: center;
+        text-transform: uppercase;
+        color: rgba(42, 51, 46, 1);
+        margin-bottom: 0px;
+    }
+
+    h2 {
+        font-family: Hellix-bold;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        leading-trim: NONE;
+        line-height: 120%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: rgba(1, 8, 27, 1);
+    }
+
+    .light {
+        .col-box {
+            background-color: rgba(251, 246, 239, 1);
+            height: 100%;
+            padding: 32px 10px;
+            border-radius: 8px;
+
+            h6 {
+                font-family: Hellix-semibold;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 18px;
+                leading-trim: NONE;
+                line-height: 120%;
+                letter-spacing: 0%;
+                text-align: center;
+
+            }
+        }
+    }
+
+    .green {
+        .col-box {
+            background-color: rgba(215, 249, 230, 1);
+            height: 100%;
+            padding: 32px 10px;
+            border-radius: 8px;
+
+            h6 {
+                font-family: Hellix-semibold;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 18px;
+                leading-trim: NONE;
+                line-height: 120%;
+                letter-spacing: 0%;
+                text-align: center;
+
+            }
+        }
+    }
+
+    .slider {
+        overflow: hidden;
+        position: relative;
+        width: 100%;
+        background: transparent;
+    }
+
+    .slide-track {
+        display: flex;
+        width: calc(250px * 32);
+        /* slide width × total slides */
+        animation: scroll 40s linear infinite;
+    }
+
+    .slide {
+        width: 150px;
+        /* Adjust as needed */
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        margin: 0px 30px;
+        justify-content: center;
+    }
+
+    .slide img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    @keyframes scroll {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+}
+
+.services {
+    h6 {
+        font-family: Hellix-semibold;
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 150%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: rgba(42, 51, 46, 1);
+        margin-bottom: 0px;
+    }
+
+    h2 {
+        font-family: Hellix-bold;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        leading-trim: NONE;
+        line-height: 120%;
+        letter-spacing: 0%;
+        color: rgba(1, 8, 27, 1);
+    }
+
+    p {
+        font-family: Hellix-regular;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 150%;
+        letter-spacing: 0%;
+        color: rgba(77, 82, 95, 1);
+    }
+
+    .col-box {
+        position: relative;
+
+        .service-image {
+            height: 681px;
+            width: 100%;
+        }
+
+        button {
+            background-color: rgba(42, 51, 46, 1);
+            padding: 20px 50px;
+            position: absolute;
+            bottom: 10px;
+            left: 0px;
+            border: none;
+            margin-left: 30px;
+
+            a {
+                font-family: Hellix-semibold;
+                font-weight: 600;
+                font-size: 20px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 10%;
+                color: #fff;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+.faq {
+    h6 {
+        font-family: Hellix-semibold;
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 150%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: rgba(42, 51, 46, 1);
+        margin-bottom: 0px;
+    }
+
+    h2 {
+        font-family: Hellix-bold;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        leading-trim: NONE;
+        line-height: 120%;
+        letter-spacing: 0%;
+        color: rgba(42, 51, 46, 1);
+    }
+
+    .accordion-item {
+        border: 1px solid var(--P-Color, rgba(120, 103, 85, 1));
+    }
+
+    .accordion-button {
+        position: relative;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        padding: var(--bs-accordion-btn-padding-y) var(--bs-accordion-btn-padding-x);
+        font-size: 1rem;
+        color: var(--bs-accordion-btn-color);
+        text-align: left;
+        background-color: var(--bs-accordion-btn-bg);
+        border-radius: 0;
+        overflow-anchor: none;
+        transition: var(--bs-accordion-transition);
+    }
+
+    .accordion-item:not(:first-of-type) {
+        border-top: 1px solid var(--P-Color, rgba(120, 103, 85, 1));
+    }
+
+    .accordion-button:not(.collapsed) {
+        color: var(--bs-accordion-active-color);
+        background-color: transparent !important;
+        box-shadow: none;
+    }
+
+    .accordion-body {
+        font-family: Hellix-regular;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 30px;
+        letter-spacing: 0%;
+    }
+}
+
+.real-insights {
+    h6 {
+        font-family: Hellix-semibold;
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: 16px;
+        leading-trim: NONE;
+        line-height: 150%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: rgba(42, 51, 46, 1);
+        margin-bottom: 0px;
+    }
+
+    h2 {
+        font-family: Hellix-bold;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 40px;
+        leading-trim: NONE;
+        line-height: 120%;
+        letter-spacing: 0%;
+        color: rgba(1, 8, 27, 1);
+    }
+
+    button {
+        background: var(--Button-Color, rgba(42, 51, 46, 1));
+        padding: 10px 30px;
+        border-radius: 30px;
+        width: fit-content;
+
+        a {
+            font-family: Hellix-semibold;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 16px;
+            leading-trim: NONE;
+            line-height: 150%;
+            letter-spacing: 0%;
+            text-align: center;
+            vertical-align: middle;
+            text-decoration: none;
+            color: #fff;
+        }
+    }
+}
+
+.agency {
+    background: url(../Images/driven-agency.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 274px;
+
+    .col-12 {
+        height: 274px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+        .bg {
+            background: var(--Button-Color, rgba(42, 51, 46, 1));
+            padding: 16px 24px;
+            border-radius: 100px;
+            border: none;
+
+            a {
+                font-family: Hellix-semibold;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 150%;
+                letter-spacing: 0%;
+                text-align: center;
+                vertical-align: middle;
+                text-decoration: none;
+                color: #fff;
+            }
+        }
+
+        .without-bg {
+            border: 1px solid rgba(255, 255, 255, 1);
+            background: transparent;
+            padding: 16px 24px;
+            border-radius: 100px;
+
+            a {
+                font-family: Hellix-semibold;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 150%;
+                letter-spacing: 0%;
+                text-align: center;
+                vertical-align: middle;
+                text-decoration: none;
+                color: #fff;
+            }
+        }
+
+        p {
+            font-family: Hellix-bold;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 30px;
+            leading-trim: NONE;
+            line-height: 120%;
+            letter-spacing: 0%;
+            text-align: center;
+            color: #ffff;
+        }
+    }
+}
